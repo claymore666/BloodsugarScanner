@@ -1,0 +1,26 @@
+# --- Porting reference: the old JugglucoNG/Juggluco source we port FROM ---
+# Kept locally as the read-only oracle. NOT tracked here — it lives on the
+# remote as the `legacy/juggluco-ng` branch + `juggluco-import-cbd5847` tag.
+# Restore with:  git worktree add reference legacy/juggluco-ng
+reference/
+
+# --- Android / Gradle / Kotlin ---
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.idea/
+captures/
+.cxx/
+*.iml
+
+# --- Rust ---
+target/
+**/*.rs.bk
+
+# --- OS / editor ---
+.DS_Store
+*.swp
